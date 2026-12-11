@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marine-workflow-engine",
+  "iv": "jrd4CvE_Ag4Ny3kn",
+  "authTag": "az45icHhWU6Z_Ew4mEL35Q",
+  "ciphertext": "5PVMXzVbjUwoR2dywbqPHzG4qKfyA86dq0sNEmAtRHwMKBVYVMXcTZp9KgS8_v7TYjBk8MsdfiOlROypVfb7eoyZTpzE8-j0QUJ0PcP_2-Nga3ZWUA7bofM4q_mB14fdKoFaxNhSHwbbupxS0C7pln6uxwoAoDLFPjB3WE5C73VsoVG6gOk0Yk4U_Exm8ymu2MdDvf9fq3rIDMKboXHqbPn2X9vTXciC_qHvN4eEJdmCc84JOP4Nz4t4InRZddCxLL85-iW8N9TIF2hztsntTOXeEUzNs5Nb5diEGZz5b2WRuxkiTuQcechkp3zwoiRkliKT5xmZckTx-9wfwD1KcSiZUKZzAdnKzCwJ-bHDdKZT-nOHXcyWUg770Sqb3qDn4D3XG4ebPRSc3GhcA0ZMPQM26q7GJZsgjSw8W-nodO1LiEW5ZcnpRMLxHc5Tcrni9BaFZDLBD7BprAioiVH_iVTmIXEJHqCj4XzOrf_SI1Z9MyLP_Sl1R0AB4lpo7f9wXJVUmSz0uNme4EpD_VRrmEKYtcbxHcY1RubimFEj7nSoRuv13VhmoM0z-B7Y-3RV0nT91CvJTOXdI8STixrl3r1w0mUXeZM2EN26xMJrP4EUwuoE5duACpvZYnGk_Wui7LByvmaOWJkx8PdvL7uBwPNYrACLYFQyf_RUENGej6kMeamWeaQ9g_49Ys5IVQnWZf03TZaReU3wuHNi7AwdFtkjLxjMUGkrlUWBZ0CWslXmifVSLV0-o5PCXK54tqXZr3kplQ",
+  "encryptedAt": "2026-12-11T09:41:07.495Z"
+}
